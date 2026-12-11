@@ -1,20 +1,20 @@
-# --- 网站基本信息 ---
-title: "Shadowrocket 官网"           # 网站标题
-description: "Rule based proxy utility client for iPhone/iPad." # 搜索引擎会抓取这段描述
-remote_theme: pages-themes/slate  # 选择主题（slate 非常适合技术文档）
+# --- Site Information ---
+title: "Shadowrocket Official Website"           # Site title
+description: "Rule based proxy utility client for iPhone/iPad." # Search engines can index this description
+remote_theme: pages-themes/slate  # Choose a theme (slate works well for technical documentation)
 
-# --- 链接与社交 ---
-# 如果你的仓库地址是 github.com/xxx/my-project
-# 那么 baseurl 填 "/my-project"；如果是个人主页仓库则留空 ""
+# --- Links and Social ---
+# If your repository is github.com/xxx/my-project
+# set baseurl to "/my-project". Leave it empty ("") for a personal site repository.
 baseurl: "/shadowrocket"
-url: "https://free-nodes.github.io"     # 你的 GitHub Pages 域名
+url: "https://free-nodes.github.io"     # Your GitHub Pages domain
 
-# --- 构建设置 ---
-markdown: kramdown                 # 默认 Markdown 解析器
-theme: jekyll-theme-slate          # 主题名
+# --- Build Settings ---
+markdown: kramdown                 # Default Markdown parser
+theme: jekyll-theme-slate          # Theme name
 
-# --- 高级 SEO 与 排除 ---
-# 避免 Jekyll 渲染某些文件夹（比如你的原始脚本或 Docker 配置）
+# --- Advanced SEO and Exclusions ---
+# Keep Jekyll from rendering certain folders (such as your original scripts or Docker configuration)
 exclude:
   - "node_modules/"
   - "vendor/"
@@ -22,7 +22,7 @@ exclude:
   - "Gemfile.lock"
   - "Docker-compose.yml"
 
-# --- 插件（可选） ---
+# --- Plugins (Optional) ---
 plugins:
-  - jekyll-seo-tag                 # 自动生成 SEO 标签（推荐）
-  - jekyll-relative-links         # 自动将相对路径转为网页链接
+  - jekyll-seo-tag                 # Generate SEO tags automatically (recommended)
+  - jekyll-relative-links         # Convert relative paths to page links automatically

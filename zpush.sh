@@ -1,4 +1,4 @@
 git add .
-git commit -m "修改 $(date '+%Y-%m-%d %H:%M:%S')" 
-# 强制更新
+git commit -m "Update $(date '+%Y-%m-%d %H:%M:%S')"
+# Force update
 git push -u origin main -f
