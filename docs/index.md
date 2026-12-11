@@ -3,6 +3,7 @@
 ![img](./assets/logo_400x400-wac.png)
 
 ## Shadowrocket 官网导航
+
 - [Shadowrocket  下载安装](./shadowrocket_download.md)
 
 - [Shadowrocket  官网地址](./shadowrocket_website.md)
@@ -13,15 +14,13 @@
 
 - [Shadowrocket  使用手册](./shadowrocket_manual.md)
 
-  
-
 ## Shadowrocket 服务器节点
 
 Shadowrocket 跟其它任何科学上网客户端一样都需要添加海外服务器节点才能使用，请先准备好机场或云服务器/VPS先安装配置好V2Ray/Trojan/SSR/Shadowsocks等服务端。
 
 ### 免费节点
 
-- 👉 点击前往获取：[免费节点](https://clashgithub.com/) 
+- 👉 点击前往获取：[免费节点](https://clashgithub.com/)
 
 ### 收费节点
 

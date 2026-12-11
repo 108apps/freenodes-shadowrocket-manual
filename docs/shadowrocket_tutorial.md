@@ -18,8 +18,8 @@ Shadowrocket又名小火箭是iOS系统即苹果手机系统下的代理软件�
 
 #### 购买价格
 
-| 区域           | 价格      | 直达                                                         |
-| -------------- | --------- | ------------------------------------------------------------ |
+| 区域           | 价格        | 直达                                                                                     |
+|--------------|-----------|----------------------------------------------------------------------------------------|
 | 美区 App Store | USD 2.99  | [美区 App Store 下载 Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) |
 | 港区 App Store | HKD 23.00 | [港区 App Store 下载 Shadowrocket](https://apps.apple.com/hk/app/shadowrocket/id932747118) |
 
@@ -33,7 +33,7 @@ Shadowrocket又名小火箭是iOS系统即苹果手机系统下的代理软件�
 
 直接使用外区 Apple ID 登录 App Store 后，使用搜索功能找到软件直接购买下载安装即可，如下图所示。
 
- ![Shadowrocket App Store 购买下载安装界面](./assets/902c854d42f579bf4f1c6cfb93a1caad.jpeg)
+![Shadowrocket App Store 购买下载安装界面](./assets/902c854d42f579bf4f1c6cfb93a1caad.jpeg)
 
 ### 节点服务器
 
@@ -51,8 +51,8 @@ Shadowrocket又名小火箭是iOS系统即苹果手机系统下的代理软件�
 
 机场推荐购买：
 
-- 【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】  免费观看netflix、disney+、primevideo、hbomax   九折优惠码：LxwSsaay
-- 【 [星辰加速（点击注册）](https://starlinkboost.com/#/register?code=9kfk8enH)】  150G/9元/月  解锁流媒体及ChatGPT等AI   九折优惠码：3UJuVnq
+- 【 [ORYMI（点击注册）](https://orymi.net/#/register?code=rDsEp8Hf)】 免费观看netflix、disney+、primevideo、hbomax 九折优惠码：LxwSsaay
+- 【 [星辰加速（点击注册）](https://starlinkboost.com/#/register?code=9kfk8enH)】 150G/9元/月 解锁流媒体及ChatGPT等AI 九折优惠码：3UJuVnq
 
 注：跳转链接可能会 **被墙** ，如多次打开失败，请使用代理打开
 
@@ -198,12 +198,12 @@ Shadowrocket又名小火箭是iOS系统即苹果手机系统下的代理软件�
 
 全局路由有以下四项可供选择，分别为配置路由模式、代理路由模式、直连路由模式、场景路由模式。
 
-| 模式 | 说明                                                         |
-| ---- | ------------------------------------------------------------ |
+| 模式 | 说明                                 |
+|----|------------------------------------|
 | 配置 | 根据配置软件自带的文件规则转发流量，也可以自定义规则，推荐使用此项。 |
-| 代理 | 通过代理转发流量，即全部流量都走代理。                       |
-| 直连 | 不使用代理转发流量，即全部流量都不走代理。                   |
-| 场景 | 根据场景转发流量，此项不常用。                               |
+| 代理 | 通过代理转发流量，即全部流量都走代理。                |
+| 直连 | 不使用代理转发流量，即全部流量都不走代理。              |
+| 场景 | 根据场景转发流量，此项不常用。                    |
 
 全局路由各模式说明
 

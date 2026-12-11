@@ -3,6 +3,7 @@
 ![img](./docs/assets/logo_400x400-wac.png)
 
 ## Shadowrocket 官网导航
+
 - [Shadowrocket  下载安装](./docs/shadowrocket_download.md)
 
 - [Shadowrocket  官网地址](./docs/shadowrocket_website.md)
@@ -19,7 +20,7 @@ Shadowrocket 跟其它任何科学上网客户端一样都需要添加海外服�
 
 ### 免费节点
 
-- 👉 点击前往获取：[免费节点](https://clashgithub.com/) 
+- 👉 点击前往获取：[免费节点](https://clashgithub.com/)
 
 ### 收费节点
 
@@ -27,9 +28,11 @@ Shadowrocket 跟其它任何科学上网客户端一样都需要添加海外服�
 
 #### 机场推荐：
 
-- 【 [ORYMI（点击注册）](https://www.orymi.net/#/register?code=rDsEp8Hf)】 免费20G流量，免费观看netflix、disney+、primevideo、hbomax 九折优惠码：LxwSsaay
-- 【 [星辰加速（点击注册）](https://www.starlinkboost.com/#/register?code=9kfk8enH)】 150G/9元/月 解锁流媒体及ChatGPT等AI 九折优惠码：3UJuVnqS
-  
+- 【 [ORYMI（点击注册）](https://www.orymi.net/#/register?code=rDsEp8Hf)】 免费20G流量，免费观看netflix、disney+、primevideo、hbomax
+  九折优惠码：LxwSsaay
+- 【 [星辰加速（点击注册）](https://www.starlinkboost.com/#/register?code=9kfk8enH)】 150G/9元/月 解锁流媒体及ChatGPT等AI
+  九折优惠码：3UJuVnqS
+
 ## Shadowrocket 共享账号
 
 - 👉 点击前往获取：[Shadowrocket 共享账号](https://shareid.tools12345.com/)

@@ -6,7 +6,7 @@ remote_theme: pages-themes/slate  # 选择主题（slate 非常适合技术文�
 # --- 链接与社交 ---
 # 如果你的仓库地址是 github.com/xxx/my-project
 # 那么 baseurl 填 "/my-project"；如果是个人主页仓库则留空 ""
-baseurl: "/shadowrocket" 
+baseurl: "/shadowrocket"
 url: "https://free-nodes.github.io"     # 你的 GitHub Pages 域名
 
 # --- 构建设置 ---
