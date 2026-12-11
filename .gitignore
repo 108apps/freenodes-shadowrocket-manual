@@ -107,3 +107,6 @@ dist
 .vscode/
 .history/
 #zpush.sh
+
+AGENTS.md
+CLAUDE.md
